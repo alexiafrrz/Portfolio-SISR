@@ -208,5 +208,5 @@ window.PORTFOLIO = {
     ]
   },
 
-  cv: { file: "assets/cv/cv.pdf" }
+  cv: { file: "assets/cv/cv_ferriz_alexia%202.pdf" }
 };
