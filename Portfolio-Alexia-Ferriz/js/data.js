@@ -25,7 +25,7 @@ window.PORTFOLIO = {
 
   links: {
     linkedin: "https://www.linkedin.com/in/alexia-ferriz",
-    github: "https://github.com/votre-compte" // <- à remplacer par votre vrai compte GitHub
+    github: "https://github.com/alexiafrrz" // <- à remplacer par votre vrai compte GitHub
   },
 
   /* Niveau : de 1 à 5 */
