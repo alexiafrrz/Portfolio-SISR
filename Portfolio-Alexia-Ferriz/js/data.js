@@ -9,7 +9,7 @@ window.PORTFOLIO = {
     footerNote: "Portfolio BTS SIO SISR, session 2026."
   },
 
-  profile: {h
+  profile: {
     name: "Alexia Ferriz",
     fullName: "FERRIZ ALEXIA",
     tagline: "BTS SIO — Option SISR",
