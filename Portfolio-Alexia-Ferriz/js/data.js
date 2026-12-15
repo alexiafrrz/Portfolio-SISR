@@ -9,7 +9,7 @@ window.PORTFOLIO = {
     footerNote: "Portfolio BTS SIO SISR, session 2026."
   },
 
-  profile: {
+  profile: {h
     name: "Alexia Ferriz",
     fullName: "FERRIZ ALEXIA",
     tagline: "BTS SIO — Option SISR",
@@ -154,15 +154,15 @@ window.PORTFOLIO = {
   /* "image" = fichier dans assets/certifications/ */
   certifications: [
     { title: "CCNA : Présentation des réseaux", issuer: "Cisco Networking Academy", date: "04/09/2026",
-      image: "assets/certifications/7d94718e-e8e7-473b-b203-d32e71a4046a.png", alt: "Certificat Cisco CCNA – Introduction to Networks" },
+      image: "assets/certifications/ccna-intro.webp", alt: "Certificat Cisco CCNA – Introduction to Networks" },
     { title: "CCNA : Switching, Routing, and Wireless Essentials (SRWE)", issuer: "Cisco Networking Academy", date: "25/11/2026",
-      image: "assets/certifications/be301373-45a0-48f8-ab6d-26bba87a9c50.png", alt: "Certificat Cisco CCNA – Routage, commutation et réseaux sans fil" },
+      image: "assets/certifications/ccna-srwe.webp", alt: "Certificat Cisco CCNA – Routage, commutation et réseaux sans fil" },
     { title: "SecNumacadémie – Sécurité des systèmes d’information", issuer: "ANSSI", date: "25/09/2025",
       image: "assets/certifications/265a0fad-8247-4a52-ae64-efe0a6d7c82b.png", alt: "Attestation SecNumacadémie – 4 modules validés avec une moyenne de 81 %" },
     { title: "RGPD – Module 1 : Le RGPD et ses notions clés", issuer: "", date: "23/09/2025",
-      image: "assets/certifications/92681c3e-a05f-474c-92ed-0d84ee35d3f7.png", alt: "Attestation CNIL – Module 1 validé à 93 %" },
+      image: "assets/certifications/rgpd-module1.webp", alt: "Attestation CNIL – Module 1 validé à 93 %" },
     { title: "RGPD – Module 2 : Les principes de la protection des données", issuer: "", date: "23/09/2025",
-      image: "assets/certifications/33d85114-68df-4652-ba59-906436f312fa.png", alt: "Attestation CNIL – Module 2 validé à 97 %" },
+      image: "assets/certifications/rgpd-module2.webp", alt: "Attestation CNIL – Module 2 validé à 97 %" },
     { title: "RGPD – Module 3 : Les responsabilités des acteurs", issuer: "", date: "23/09/2025",
       image: "assets/certifications/7a091859-e41e-4596-b9af-7f12a92919e6.png", alt: "Attestation CNIL – Module 3 validé à 92 %" },
     { title: "RGPD – Module 4 : Le DPO et les outils de la conformité", issuer: "", date: "24/09/2025",
@@ -172,13 +172,13 @@ window.PORTFOLIO = {
     { title: "RGPD – Module 6 : Travail et données personnelles", issuer: "", date: "24/09/2025",
       image: "assets/certifications/7f003774-9e23-41ac-990f-6c0fe594fe75.png", alt: "Attestation CNIL – Module 6 validé à 88 %" },
     { title: "Découvrez l’univers de la cybersécurité", issuer: "", date: "",
-      image: "assets/certifications/f81b0688-0313-4080-873a-81bfc6379742.png", alt: "Formation OpenClassrooms en cybersécurité validée à 100 %" },
+      image: "assets/certifications/oc-cybersecurite.webp", alt: "Formation OpenClassrooms en cybersécurité validée à 100 %" },
     { title: "Concevez votre réseau TCP/IP", issuer: "", date: "",
-      image: "assets/certifications/8ad196fd-d990-45a1-934b-1be6c06f7538.png", alt: "Formation OpenClassrooms sur les réseaux TCP/IP validée à 100 %" },
+      image: "assets/certifications/oc-tcpip.webp", alt: "Formation OpenClassrooms sur les réseaux TCP/IP validée à 100 %" },
     { title: "Apprenez les bases du langage Python", issuer: "", date: "",
-      image: "assets/certifications/acd9cfcc-92cc-4b1d-9e87-c352a1fa685c.png", alt: "Formation OpenClassrooms Python validée à 100 %" },
+      image: "assets/certifications/oc-python.webp", alt: "Formation OpenClassrooms Python validée à 100 %" },
     { title: "Créez votre site web avec HTML5 et CSS3", issuer: "", date: "",
-      image: "assets/certifications/d0f7ac20-b9bc-4fec-9a0d-79a5108ae39b.png", alt: "Formation OpenClassrooms HTML5 et CSS3 validée à 100 %" }
+      image: "assets/certifications/oc-html5-css3.webp", alt: "Formation OpenClassrooms HTML5 et CSS3 validée à 100 %" }
   ],
 
   watch: {
