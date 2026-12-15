@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Remplacez VOTRE-COMPTE par votre nom d'utilisateur GitHub -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://VOTRE-COMPTE.github.io/portfolio/</loc></url>
-  <url><loc>https://VOTRE-COMPTE.github.io/portfolio/rgpd.html</loc></url>
-  <url><loc>https://VOTRE-COMPTE.github.io/portfolio/cgu.html</loc></url>
+  <url><loc>https://alexiafrrz.github.io/Portfolio-SISR/Portfolio-Alexia-Ferriz/</loc></url>
+  <url><loc>https://alexiafrrz.github.io/Portfolio-SISR/Portfolio-Alexia-Ferriz/rgpd.html</loc></url>
+  <url><loc>https://alexiafrrz.github.io/Portfolio-SISR/Portfolio-Alexia-Ferriz/cgu.html</loc></url>
 </urlset>
