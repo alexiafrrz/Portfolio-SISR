@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alexiafrrz.github.io/Portfolio-SISR/sitemap.xml

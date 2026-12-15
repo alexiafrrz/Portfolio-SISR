@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FERRIZ ALEXIA — Portfolio BTS SIO SISR</title>
+  <meta name="description" content="Portfolio d'Alexia Ferriz, étudiante en BTS SIO option SISR : compétences, stages, projets, certifications et veille technologique.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://alexiafrrz.github.io/Portfolio-SISR/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="FERRIZ ALEXIA — Portfolio BTS SIO SISR">
+  <meta property="og:description" content="Compétences, stages, projets, certifications et veille technologique.">
+  <meta property="og:url" content="https://alexiafrrz.github.io/Portfolio-SISR/">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230f172a'/%3E%3Ctext x='50' y='67' font-size='52' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EAF%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <noscript><p style="padding:1rem;background:#fff3cd">Ce portfolio nécessite JavaScript pour afficher son contenu.</p></noscript>
+  <a class="skip" href="#contenu">Aller au contenu principal</a>
+
+  <header class="topbar">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="brand" href="#hero" id="brand"></a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <ul class="menu" id="menu">
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#veille">Veille</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div>
+          <p class="eyebrow" id="hero-tagline"></p>
+          <h1 id="hero-name"></h1>
+          <p class="hero-sub" id="hero-sub"></p>
+          <a class="btn" href="#projets">Découvrir mes projets <span aria-hidden="true">→</span></a>
+        </div>
+        <img id="hero-photo" class="avatar" alt="" width="220" height="220">
+      </div>
+    </section>
+
+    <section id="apropos" class="section">
+      <div class="container">
+        <h2><span class="dot"></span>À propos de moi</h2>
+        <div class="about">
+          <p id="about-text"></p>
+          <aside class="card info">
+            <dl>
+              <dt>Localisation</dt><dd id="info-loc"></dd>
+              <dt>E-mail</dt><dd><a id="info-mail" href="#"></a></dd>
+              <dt>Téléphone</dt><dd><a id="info-phone" href="#"></a></dd>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="competences" class="section alt">
+      <div class="container">
+        <h2><span class="dot"></span>Compétences</h2>
+        <p class="muted">Regroupées par domaine.</p>
+        <div class="grid grid-4" id="skills"></div>
+      </div>
+    </section>
+
+    <section id="formations" class="section">
+      <div class="container">
+        <h2><span class="dot"></span>Formations</h2>
+        <ul class="timeline" id="education"></ul>
+      </div>
+    </section>
+
+    <section id="stages" class="section alt">
+      <div class="container">
+        <h2><span class="dot"></span>Stages</h2>
+        <div class="grid grid-2" id="internships"></div>
+      </div>
+    </section>
+
+    <section id="projets" class="section">
+      <div class="container">
+        <h2><span class="dot"></span>Projets</h2>
+        <p class="muted">Filtrez par catégorie.</p>
+        <div class="filters" id="filters" role="group" aria-label="Filtrer les projets par catégorie"></div>
+        <div class="grid grid-3" id="projects"></div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section alt">
+      <div class="container">
+        <h2><span class="dot"></span>Certifications</h2>
+        <div class="grid grid-3" id="certs"></div>
+      </div>
+    </section>
+
+    <section id="veille" class="section">
+      <div class="container">
+        <h2><span class="dot"></span>Veille technologique</h2>
+        <div class="grid grid-3" id="watch"></div>
+      </div>
+    </section>
+
+    <section id="cv" class="section alt">
+      <div class="container">
+        <h2><span class="dot"></span>Mon CV</h2>
+        <p><a class="btn" id="cv-link" href="#" download>Télécharger mon CV (PDF)</a></p>
+        <iframe id="cv-frame" class="cv-frame" title="Visionneuse du CV au format PDF"></iframe>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2><span class="dot"></span>Me contacter</h2>
+        <form id="contact-form" class="card form" novalidate>
+          <div class="hp" aria-hidden="true">
+            <label>Laissez ce champ vide <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <label>Nom *<input type="text" name="name" required></label>
+          <label>E-mail *<input type="email" name="email" required></label>
+          <label>Sujet<input type="text" name="subject"></label>
+          <label>Message *<textarea name="message" rows="6" required></textarea></label>
+          <button class="btn" type="submit">Envoyer le message</button>
+          <p id="form-status" class="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <strong id="foot-name"></strong>
+        <p id="foot-note"></p>
+      </div>
+      <div>
+        <strong>Réseaux sociaux</strong>
+        <p><a id="lnk-linkedin" href="#" target="_blank" rel="noopener">Profil LinkedIn</a><br>
+           <a id="lnk-github" href="#" target="_blank" rel="noopener">Profil GitHub</a></p>
+      </div>
+      <div>
+        <strong>Informations légales</strong>
+        <p><a href="rgpd.html">Confidentialité (RGPD)</a><br>
+           <a href="cgu.html">Conditions d'utilisation (CGU)</a><br>
+           <a href="sitemap.xml">Plan du site</a></p>
+      </div>
+      <div>
+        <strong>Cookies</strong>
+        <p>Ce site utilise uniquement des cookies techniques et, si vous l'acceptez, une mesure d'audience anonymisée.</p>
+        <button class="btn-link" id="cookie-manage">Gérer mes préférences</button>
+      </div>
+    </div>
+    <p class="copy" id="foot-copy"></p>
+  </footer>
+
+  <div class="cookie" id="cookie" role="dialog" aria-label="Gestion des cookies" hidden>
+    <p>Nous utilisons des cookies techniques nécessaires au site et, avec votre accord, un outil de mesure d'audience respectueux du RGPD (aucune donnée personnelle vendue ni transmise à des tiers publicitaires). Voir la <a href="rgpd.html">politique de confidentialité</a>.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost" id="cookie-no">Refuser</button>
+      <button class="btn" id="cookie-yes">Accepter</button>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
