@@ -14,7 +14,7 @@ window.PORTFOLIO = {
     fullName: "FERRIZ ALEXIA",
     tagline: "BTS SIO — Option SISR",
     subtitle: "Étudiante en BTS SIO option SISR",
-    photo: "assets/hero.jpg",
+    photo: "assets/photo%20pro2.jpg",
     photoAlt: "Photo de profil d'Alexia Ferriz",
     about:
       "Actuellement étudiante en BTS SIO (Services Informatiques aux Organisations), option SISR (Solutions d’Infrastructure, Systèmes et Réseaux), je m’intéresse à l’administration des systèmes et réseaux, à la maintenance informatique et à la cybersécurité. Mes expériences professionnelles m’ont permis de développer mon autonomie, ma rigueur, mon sens du relationnel et ma capacité à travailler en équipe. Curieuse, sérieuse et motivée, je souhaite approfondir mes connaissances et évoluer dans le domaine de l’informatique. À travers ce portfolio, je vous invite à découvrir mon parcours, mes compétences, mes expériences professionnelles ainsi que les différents projets réalisés au cours de ma formation.",
