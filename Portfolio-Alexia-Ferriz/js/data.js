@@ -104,7 +104,7 @@ window.PORTFOLIO = {
     {
       title: "Interconnexion sécurisée de deux sites – Marseille et Paris",
       category: "Réseaux",
-      image: "assets/projects/fb97b69e-38a7-4796-977d-88875124cd19.png",
+      image: "assets/projects/Interconnexion%20s%C3%A9curis%C3%A9e%20de%20deux%20sites%20%E2%80%93%20Marseille%20et%20Paris.png",
       imageAlt: "Architecture réseau sécurisée entre Marseille et Paris",
       text: "Conception d’une infrastructure réseau permettant l’interconnexion sécurisée de deux sites distants via un VPN IPsec. Centralisation des services DHCP, DNS et Web, configuration des pare-feux pfSense et mise en place d’un relais DHCP dans un environnement virtualisé.",
       tags: ["VMware", "pfSense", "IPsec", "VPN", "DHCP", "DNS", "Linux", "DHCP Relay"]
@@ -112,7 +112,7 @@ window.PORTFOLIO = {
     {
       title: "Déploiement d'une infrastructure Active Directory",
       category: "Systèmes",
-      image: "assets/projects/07057fa2-f329-4245-a8c4-30efae1556a0.png",
+      image: "assets/projects/D%C3%A9ploiement%20dune%20infrastructure%20Active%20Directory.png",
       imageAlt: "Administration des utilisateurs et des groupes Active Directory",
       text: "Conception d’une infrastructure Active Directory pour une entreprise de 50 salariés. Centralisation de l’authentification, gestion des utilisateurs et des groupes, application de stratégies GPO, configuration des partages réseau et des droits NTFS, déploiement d’un intranet et sécurisation des accès.",
       tags: ["Windows Server", "Active Directory", "AD DS", "DNS", "GPO", "NTFS", "IIS", "pfSense"]
@@ -120,7 +120,7 @@ window.PORTFOLIO = {
     {
       title: "Infrastructure haute disponibilité et supervision Linux",
       category: "Systèmes",
-      image: "assets/projects/46ee9def-5a84-4840-a31e-92d307a51587.png",
+      image: "assets/projects/Infrastructure%20haute%20disponibilit%C3%A9%20et%20supervision%20Linux.png",
       imageAlt: "Infrastructure Linux haute disponibilité et supervision des serveurs",
       text: "Conception d’une infrastructure Linux haute disponibilité pour garantir la continuité des services informatiques. Mise en place d’une répartition de charge avec HAProxy, supervision des serveurs, sécurisation des données avec un RAID 1 et automatisation des sauvegardes. Le projet comprend également des tests de résistance aux pannes.",
       tags: ["Linux", "HAProxy", "RAID 1", "OPNsense", "Bash", "vsftpd", "Virtualisation"]
@@ -128,7 +128,7 @@ window.PORTFOLIO = {
     {
       title: "Infrastructure et sécurité réseau multisite – Perpignan et Bordeaux",
       category: "Réseaux",
-      image: "assets/projects/aec5f747-0b98-4cee-92f7-2691a394ac7d.png",
+      image: "assets/projects/Infrastructure%20et%20s%C3%A9curit%C3%A9%20r%C3%A9seau%20multisite%20%E2%80%93%20Perpignan%20et%20Bordeaux.png",
       imageAlt: "Architecture réseau sécurisée entre Perpignan et Bordeaux avec VPN et filtrage réseau",
       text: "Conception d’une infrastructure multisite sécurisée pour l’entreprise fictive TechServices. Déploiement des services Active Directory, DNS et DHCP, segmentation du réseau par VLAN, filtrage Web, inspection HTTPS, interconnexion VPN IPsec et accès distant sécurisé. Centralisation des journaux de sécurité avec Syslog afin d’assurer la traçabilité des événements réseau.",
       tags: ["Active Directory", "Windows Server", "VLAN", "DNS", "DHCP", "GPO", "IPsec", "OpenVPN", "Syslog", "HTTPS", "NAT", "DMZ"]
@@ -136,7 +136,7 @@ window.PORTFOLIO = {
     {
       title: "Déploiement et sécurisation d'un réseau Wi-Fi avec Cisco Packet Tracer",
       category: "Réseaux",
-      image: "assets/projects/8a11f543-3169-4653-b3ab-6e156aad94fa.png",
+      image: "assets/projects/D%C3%A9ploiement%20et%20s%C3%A9curisation%20dun%20r%C3%A9seau%20Wi-Fi%20avec%20Cisco%20Packet%20Tracer.png",
       imageAlt: "Topologie réseau Wi-Fi Cisco avec segmentation VLAN et filtrage ACL",
       text: "Conception d’un réseau sans fil sous Cisco Packet Tracer intégrant un contrôleur Wi-Fi WLC, trois points d’accès et des commutateurs. Configuration des VLAN, du routage inter-VLAN et du service DHCP. Mise en place de listes de contrôle d’accès (ACL) pour sécuriser et contrôler les communications entre les différents réseaux.",
       tags: ["Cisco Packet Tracer", "Cisco IOS", "VLAN", "ACL", "DHCP", "WLC", "Wi-Fi", "Routage inter-VLAN"]
@@ -144,7 +144,7 @@ window.PORTFOLIO = {
     {
       title: "Conception et sécurisation d'une infrastructure Linux",
       category: "Cybersécurité",
-      image: "assets/projects/0c8d8ee4-9f3c-431b-b53b-80f7809720bb.png",
+      image: "assets/projects/Conception%20et%20s%C3%A9curisation%20dune%20infrastructure%20Linux.png",
       imageAlt: "Infrastructure Linux segmentée avec pare-feu, VPN, détection d'intrusions et sauvegardes",
       text: "Conception d’une infrastructure Linux sécurisée pour l’entreprise fictive SECURITIS. Segmentation du réseau en cinq zones, configuration d’un pare-feu nftables, sécurisation des accès SSH et déploiement d’un VPN WireGuard. Mise en place de mécanismes de détection d’intrusions, de surveillance de l’intégrité des fichiers, d’audit système et de sauvegardes automatisées. Évaluation de la sécurité dans un environnement pédagogique contrôlé avec Kali Linux.",
       tags: ["Debian", "VMware", "nftables", "SSH", "WireGuard", "Suricata", "Fail2ban", "AIDE", "auditd", "BorgBackup", "Bash", "Kali Linux", "Nginx", "MariaDB"]
