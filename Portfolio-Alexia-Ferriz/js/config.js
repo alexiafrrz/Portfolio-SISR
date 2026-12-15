@@ -6,5 +6,5 @@ window.SITE_CONFIG = {
      - Pour un vrai envoi : créez un formulaire gratuit sur https://formspree.io,
        collez l'URL ci-dessous (ex. "https://formspree.io/f/abcdwxyz").
        Le formulaire l'utilisera automatiquement. */
-  formEndpoint: ""
+  formEndpoint: "https://formspree.io/f/xoewwbak"
 };
